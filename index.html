@@ -573,6 +573,32 @@ h2{font-size:clamp(40px,5.4vw,58px)}
 .hero-media .hero-chip{top:auto;bottom:-20px;right:14px}
 .hero-ba-cap{margin-top:38px}
 @media print{.quickbook{display:none}}
+/* hero contrast lock: hero always light with dark text, in light AND dark mode,
+   so dark-green heading/body text never sits on a black background */
+.hero{background:linear-gradient(180deg,#ffffff 0%,#eef5ef 100%);color:#17211b;color-scheme:only light}
+.hero::before{background:radial-gradient(720px 420px at 92% 0%,rgba(245,164,0,.20),transparent 62%),repeating-linear-gradient(115deg,rgba(12,43,28,.035) 0 2px,transparent 2px 28px)}
+.hero-word{-webkit-text-stroke:2px rgba(12,43,28,.10)}
+.hero h1{color:#0c2b1c}
+.hero h1 em{color:#14532f;box-shadow:inset 0 -.28em 0 rgba(245,164,0,.55)}
+.hero .tagline{color:#14532f}
+.hero .sub{color:#2b3f32}
+.hero .btn-outline{border-color:#14532f;color:#14532f;background:#ffffff}
+.hero .btn-outline:hover{background:#eef5ef}
+.hero .trust{color:#17211b}
+.hero .trust svg{color:#14532f}
+.hero-stats{border-top-color:#c9dccd}
+.hero-stats>div{border-left-color:#c9dccd}
+.hero-stats .n{color:#14532f}
+.hero-stats .l{color:#2b3f32}
+.hero-reviews{background:#ffffff;border-color:#c9dccd}
+.hero-reviews .hr-label{color:#14532f}
+.hero-reviews a{color:#14532f}
+.hero-reviews li{color:#2b3f32}
+.hero-reviews li b{color:#0c2b1c}
+.hero-reviews .hr-stars{color:#8a5700}
+.hero .scroll-cue{color:#14532f}
+.hero-ba-cap{color:#14532f}
+.hero-ba-cap span{color:#2b3f32}
 </style>
 </head>
 <body>
